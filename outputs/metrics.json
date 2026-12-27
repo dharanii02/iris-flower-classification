@@ -1,0 +1,53 @@
+{
+  "best_k": 3,
+  "cv_accuracy_scaled": 0.9667,
+  "test_accuracy": 0.9333,
+  "test_correct": 28,
+  "test_total": 30,
+  "macro_precision": 0.9444,
+  "macro_recall": 0.9333,
+  "macro_f1": 0.9327,
+  "confusion_matrix": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      2,
+      8
+    ]
+  ],
+  "comparison": [
+    {
+      "model": "KNN (K=3, unscaled)",
+      "cv_accuracy": 0.9583,
+      "test_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "model": "KNN (K=3, scaled)",
+      "cv_accuracy": 0.9667,
+      "test_accuracy": 0.9333,
+      "macro_f1": 0.9327
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_accuracy": 0.9583,
+      "test_accuracy": 0.9333,
+      "macro_f1": 0.9333
+    },
+    {
+      "model": "Decision Tree",
+      "cv_accuracy": 0.9417,
+      "test_accuracy": 0.9333,
+      "macro_f1": 0.9333
+    }
+  ]
+}
